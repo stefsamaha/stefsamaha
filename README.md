@@ -8,8 +8,6 @@ My work sits at the intersection of **quantitative research, applied ML, and pro
 
 I am currently in **M1 (the first year) of the X-HEC MSc Data Science & AI** at **École Polytechnique and HEC Paris**, and an **incoming Quantitative Research Intern at Millennium**. I graduated from the **American University of Beirut** with a degree in **Computer & Communications Engineering** and a **4.0/4.0 GPA**.
 
-Alongside my studies, I conduct **social science research under the supervision of Étienne Ollion and Julien Boelaert**, exploring the question: **Can AI replace human participants in surveys and experiments?**
-
 Recent work includes AI/RAG systems at **Murex**, agentic browser automation at **Gaya.ai**, and independent quantitative research projects in stock prediction, alpha ranking, option pricing, and systematic strategies.
 
 ---
